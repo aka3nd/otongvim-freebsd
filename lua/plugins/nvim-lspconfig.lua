@@ -43,7 +43,7 @@ return {
 
 		-- C
 		vim.lsp.config("clangd-c", {
-			cmd = { "clangd22" },
+			cmd = { "clangd21" },
 			filetypes = { "c" },
 
 			init_options = {
@@ -57,7 +57,7 @@ return {
 
 		-- C++
 		vim.lsp.config("clangd-cpp", {
-			cmd = { "clangd22" },
+			cmd = { "clangd21" },
 			filetypes = { "cpp", "cxx", "cc" },
 
 			init_options = {
